@@ -1,0 +1,6 @@
+{
+  "name": "LinguaFlow Live",
+  "description": "Real-time natural translation powered by Gemini 3.1 Flash Live. Speak in any language and hear the translation instantly.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["Real-time Audio Translation", "Multilingual Support", "Dark/Light Mode"]
+}
